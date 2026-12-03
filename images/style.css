@@ -1906,3 +1906,192 @@ footer span {
         grid-column: auto;
     }
 }
+
+/* ==============================
+   PRIME DRIVE SIGN UP PAGE
+============================== */
+
+.signup-page {
+    background: #080808;
+    color: white;
+}
+
+.signup-section {
+    min-height: 850px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 65px 7%;
+    gap: 45px;
+    align-items: center;
+}
+
+/* LEFT IMAGE */
+
+.signup-image {
+    min-height: 680px;
+    background:
+        linear-gradient(
+            rgba(0,0,0,.25),
+            rgba(0,0,0,.78)
+        ),
+        url("https://cdn.pixabay.com/photo/2023/10/29/12/22/bmw-8349963_1280.jpg");
+
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    display: flex;
+    align-items: end;
+    padding: 45px;
+}
+
+.signup-image-content span {
+    color: #d4af37;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.signup-image-content h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.signup-image-content p {
+    color: #ddd;
+    line-height: 1.8;
+}
+
+/* FORM CONTAINER */
+
+.signup-container {
+    background: #171717;
+    border: 1px solid #333;
+    border-radius: 15px;
+    padding: 40px;
+    max-width: 520px;
+    width: 100%;
+    margin: auto;
+}
+
+.signup-heading {
+    margin-bottom: 30px;
+}
+
+.signup-heading h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.signup-heading p {
+    color: #aaa;
+}
+
+/* INPUTS */
+
+.signup-input-group {
+    margin-bottom: 20px;
+}
+
+.signup-input-group label {
+    display: block;
+    margin-bottom: 9px;
+    font-size: 14px;
+    color: #ddd;
+}
+
+.signup-input-group input {
+    width: 100%;
+    padding: 15px;
+    background: #0b0b0b;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+}
+
+.signup-input-group input:focus {
+    border-color: #d4af37;
+}
+
+/* TERMS */
+
+.signup-terms {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 25px 0;
+    color: #bbb;
+    font-size: 13px;
+}
+
+.signup-terms input {
+    accent-color: #d4af37;
+}
+
+/* BUTTON */
+
+.signup-btn {
+    width: 100%;
+    padding: 16px;
+    background: #d4af37;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.signup-btn:hover {
+    background: white;
+}
+
+/* MESSAGE */
+
+.signup-message {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 13px;
+}
+
+.login-link {
+    text-align: center;
+    margin-top: 25px;
+    color: #aaa;
+    font-size: 14px;
+}
+
+.login-link a {
+    color: #d4af37;
+    text-decoration: none;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+    .signup-section {
+        grid-template-columns: 1fr;
+    }
+
+    .signup-image {
+        min-height: 400px;
+    }
+}
+
+@media (max-width: 600px) {
+    .signup-section {
+        padding: 35px 5%;
+    }
+
+    .signup-container {
+        padding: 25px 18px;
+    }
+
+    .signup-image {
+        padding: 25px;
+    }
+
+    .signup-image-content h1 {
+        font-size: 30px;
+    }
+}
